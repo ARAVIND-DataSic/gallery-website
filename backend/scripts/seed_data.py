@@ -1,12 +1,12 @@
 from sqlalchemy import select
 
-from app.core.database import Base, SessionLocal, engine
+from app.core.database import SessionLocal
 from app.core.security import hash_password
 from app.models import Artist, Artwork, Category, User
 
 
 def seed():
-    Base.metadata.create_all(bind=engine)
+
     db = SessionLocal()
     try:
         admin = db.scalar(select(User).where(User.email == "admin@example.com"))

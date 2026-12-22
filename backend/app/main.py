@@ -38,8 +38,3 @@ app.include_router(admin.router)
 @app.get("/health")
 def health():
     return {"status": "ok", "environment": settings.app_env}
-
-
-@app.on_event("startup")
-def create_tables():
-    Base.metadata.create_all(bind=engine)
