@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Forma — Shop art prints</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="collection.js"></script><script defer src="app.js"></script>
+</head><body>
+<header><div class="wrap bar">
+<div class="logo"><span aria-hidden="true">✳</span>Forma</div>
+<nav><button id="browse" aria-pressed="true">Shop</button><button id="saved" aria-pressed="false">Saved <span id="count"></span></button></nav>
+<label><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="M15 15L22 22"/></svg><input type="search" placeholder="Search art or artists" aria-label="Search art or artists"></label><button id="cart">Cart <span id="qty">0</span></button>
+</div></header>
+<main class="wrap"><h1>Shop art prints</h1>
+<div class="tools"><div id="filters"></div><div class="sort"><span id="total" role="status"></span><select aria-label="Sort prints"><option value="0">Featured</option><option value="1">Price low to high</option><option value="-1">Price high to low</option></select></div></div>
+<section aria-label="Artworks" id="grid"></section>
+<div id="empty" hidden><h2></h2><button id="reset">Explore all art</button></div>
+<footer>Demo shop. Sample prices in USD. Orders and payments are disabled.</footer></main>
+<dialog aria-labelledby="name"><div class="controls"><button id="previous" aria-label="Previous artwork">←</button><button id="next" aria-label="Next artwork">→</button><button id="close" aria-label="Close viewer">×</button></div><div id="large"></div><div class="caption"><div><h2 id="name"></h2><span id="by"></span></div><button id="save"></button></div><div id="details"></div><button id="buy" class="primary">Add to cart</button></dialog>
+<dialog id="basket" aria-labelledby="heading"><div class="caption"><h2 id="heading"></h2><button id="dismiss" aria-label="Close cart">×</button></div>
+<div id="lines"></div><div class="caption"><strong>Subtotal</strong><strong id="sum" aria-live="polite"></strong></div>
+<p id="note"></p><button id="review" class="primary"></button><button id="continue">Continue shopping</button></dialog>
+<template><article><button class="open"><div class="picture"></div><strong></strong><span></span><b></b></button><button class="add">Add to cart</button><button class="heart"></button></article></template>
+</body></html>
