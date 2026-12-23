@@ -35,7 +35,12 @@ and database-related responsibilities for the Gallery Website marketplace.
 Location: backend/scripts/seed_data.py
 
 ## 6. Migration Location
-Location: backend/migrations/versions/
+
+Alembic configuration: backend/alembic.ini
+
+Migration files: database/migrations/versions/
+
+Migration environment: database/migrations/env.py
 
 ## 7. Pending Reviews
 - Original artwork inventory limit.
@@ -47,3 +52,4 @@ Location: backend/migrations/versions/
 ## 8. Important
 Coordinate schema changes with the backend developer before
 modifying shared database models or migrations.
+
